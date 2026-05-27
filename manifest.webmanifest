@@ -1,0 +1,27 @@
+{
+  "name": "WiseHub App",
+  "short_name": "WiseHub",
+  "description": "Aplicativo WiseHub para custo de vida, benchmarks, impostos, vistos e servicos para membros.",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#1f55ff",
+  "background_color": "#eaf0fe",
+  "icons": [
+    {
+      "src": "icons/wisehub-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/wisehub-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["business", "finance", "travel"],
+  "lang": "pt-BR"
+}
